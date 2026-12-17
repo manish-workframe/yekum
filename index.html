@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YEKUM Delivery Portal</title>
+<meta name="claude:search" content="A demo of a private client delivery portal for a 12-week programme between YEKUM and Workframe. Shows programme health, approvals with file previews, a workplan with timeline, task notes, discussion and weekly updates, in a dark mint-and-gold theme. Sample data only.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#081310">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <img class="brand-mark" src="assets/img/yekum-mark.png" alt="" width="38" height="38">
+        <span class="wordmark" id="wordmark">YEKUM</span>
+        <span class="x" aria-hidden="true">×</span>
+        <span class="logo-wf"><img src="assets/img/workframe-logo.png" alt="Workframe" height="15"></span>
+        <span class="rule" aria-hidden="true"></span>
+        <span class="po">Programme Office</span>
+      </div>
+      <div class="who">
+        <span class="demo-ribbon" id="demoRibbon" hidden>Demo data</span>
+        <span class="digest" id="digestNote"></span>
+        <div style="position:relative">
+          <button class="userchip" id="userChip" aria-haspopup="menu" aria-expanded="false" type="button"><span class="av workframe">·</span></button>
+          <div class="menu" id="userMenu" role="menu" hidden></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero">
+      <div style="min-width:0">
+        <div class="kick" id="kicker">YEKUM × Workframe · Confidential</div>
+        <h1 id="pTitle">12-Week Delivery Programme</h1>
+        <div class="meta" id="bandMeta"><span class="skel-line" style="width:320px;display:inline-block"></span></div>
+      </div>
+      <div class="meter" id="meter"></div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" href="#overview" data-v="overview">Overview</a>
+      <a class="tab" href="#workplan" data-v="workplan">Workplan</a>
+      <a class="tab" href="#approvals" data-v="approvals">Approvals <span class="badge" id="apBadge" hidden>0</span></a>
+      <a class="tab" href="#updates" data-v="updates">Weekly updates</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="view">
+  <div class="card skel-card"><div class="skel-line" style="width:30%"></div><div class="skel-line" style="width:85%;height:18px"></div><div class="skel-line" style="width:60%;height:18px"></div></div>
+  <div class="card skel-card"><div class="skel-line" style="width:100%;height:60px"></div></div>
+  <div class="card skel-card"><div class="skel-line" style="width:40%"></div><div class="skel-line" style="width:90%"></div><div class="skel-line" style="width:75%"></div></div>
+</main>
+
+<div class="scrim" id="scrim" data-act="close"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true"></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js?v=1"></script>
+<script>try{if(!localStorage.getItem("yekum-portal-demo-user"))localStorage.setItem("yekum-portal-demo-user","workframe")}catch(e){}</script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script defer src="assets/js/auth.js?v=1"></script>
+<script defer src="assets/js/store.js?v=1"></script>
+<script defer src="assets/js/app.js?v=1"></script>
+</body>
+</html>

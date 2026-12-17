@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign in · YEKUM Delivery Portal</title>
+<meta name="claude:search" content="A demo of a private client delivery portal for a 12-week programme between YEKUM and Workframe. Shows programme health, approvals with file previews, a workplan with timeline, task notes, discussion and weekly updates, in a dark mint-and-gold theme. Sample data only.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070E0C">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+<link rel="stylesheet" href="assets/css/login.css?v=1">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-l">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="partners">
+      <span class="logo-wf"><img src="assets/img/workframe-logo.png" alt="Workframe" height="15"></span>
+      <span class="eyebrow">Programme Office · Confidential</span>
+    </div>
+    <div class="emblem">
+      <img src="assets/img/yekum-logo.png" alt="YEKUM" width="300" height="300">
+    </div>
+    <div class="pitch">
+      <h1>Your programme, in one place.</h1>
+      <p>Live progress from Workframe, every deliverable with its versions, and a clear record of what YEKUM approved and when.</p>
+    </div>
+  </section>
+  <section class="auth-r">
+    <div class="auth-card">
+      <div style="display:grid;gap:8px">
+        <span class="eyebrow">YEKUM × Workframe</span>
+        <h2>Sign in</h2>
+        <p class="lead">Use the Google account your invitation was sent to.</p>
+      </div>
+      <div class="msg" id="msg" role="alert" hidden></div>
+      <button class="gbtn" id="google" type="button">
+        <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+        <span id="gLabel">Continue with Google</span>
+      </button>
+      <div class="demo" id="demo" hidden>
+        <span class="eyebrow">Demo mode · sample data</span>
+        <div><button class="btn sm" data-demo="workframe" type="button">Continue as Workframe</button><button class="btn sm" data-demo="client" type="button" id="demoClient">Continue as YEKUM</button></div>
+      </div>
+      <p class="foot">Secured by Google sign-in. Access is limited to invited accounts, and activity is recorded in the programme audit trail.</p>
+    </div>
+  </section>
+</div>
+<script src="assets/js/config.js?v=1"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="assets/js/auth.js?v=1"></script>
+<script src="assets/js/login.js?v=1"></script>
+</body>
+</html>
